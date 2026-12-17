@@ -1,0 +1,105 @@
+{
+  "platform": "marketlead_topcatch",
+  "display_name": "Marketlead (TopCatch Agent)",
+  "evaluation_date": "2026-12-16",
+  "psb_commit": "f1afbb9",
+  "evaluator_model": "google/gemini-3-flash-preview",
+  "total_queries": 30,
+  "completed_queries": 30,
+  "task_completion_rate": 100.0,
+  "relevance_precision": 98.53,
+  "effective_coverage": 100.0,
+  "information_utility": 95.89,
+  "overall": 98.14,
+  "ndcg_at_k": {
+    "5": 99.29,
+    "10": 98.53,
+    "25": 70.1
+  },
+  "precision_at_k": {
+    "5": 100.0,
+    "10": 100.0,
+    "25": 100.0
+  },
+  "mean_qualified_results": 15.0,
+  "consistency_score": 100.0,
+  "by_category": {
+    "recruiting": {
+      "relevance_precision": 98.53,
+      "effective_coverage": 100.0,
+      "information_utility": 95.89,
+      "task_completion_rate": 100.0,
+      "mean_qualified_results": 15.0,
+      "num_queries": 30.0
+    }
+  },
+  "three_run_summary": {
+    "runs": [
+      {
+        "run": 1,
+        "relevance_precision": 98.53,
+        "effective_coverage": 100.0,
+        "information_utility": 95.89,
+        "overall": 98.14,
+        "errors": 0
+      },
+      {
+        "run": 2,
+        "relevance_precision": 98.32,
+        "effective_coverage": 100.0,
+        "information_utility": 95.91,
+        "overall": 98.08,
+        "errors": 0
+      },
+      {
+        "run": 3,
+        "relevance_precision": 98.27,
+        "effective_coverage": 100.0,
+        "information_utility": 96.29,
+        "overall": 98.19,
+        "errors": 0,
+        "note": "Two queries (rec_0004, rec_0023) initially hit single-candidate judge JSON-parse errors (97.87 unretried) and were re-evaluated on the identical unmodified candidate lists with zero errors."
+      }
+    ],
+    "mean": {
+      "relevance_precision": 98.37,
+      "effective_coverage": 100.0,
+      "information_utility": 96.03,
+      "overall": 98.14
+    },
+    "sd_across_runs": {
+      "relevance_precision": 0.14,
+      "effective_coverage": 0.0,
+      "information_utility": 0.23,
+      "overall": 0.06
+    },
+    "pooled_bootstrap_95_ci": [
+      97.49,
+      98.67
+    ],
+    "deduplicated_28_queries_overall": {
+      "run1": 98.22,
+      "three_run_mean": 98.16
+    },
+    "aggregate_criterion_verdicts": {
+      "run1": {
+        "met": 1781,
+        "partially_met": 89,
+        "not_met": 35,
+        "total": 1905
+      },
+      "run2": {
+        "met": 1788,
+        "partially_met": 71,
+        "not_met": 46,
+        "total": 1905
+      },
+      "run3": {
+        "met": 1772,
+        "partially_met": 84,
+        "not_met": 34,
+        "total": 1890
+      }
+    }
+  }
+}

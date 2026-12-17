@@ -1,0 +1,4215 @@
+{
+  "platform": "marketlead_topcatch",
+  "run": 1,
+  "psb_commit": "f1afbb9",
+  "evaluator_model": "google/gemini-3-flash-preview",
+  "privacy_notice": "Personal identifiers, names, URLs, individual criterion-level verdicts, and free-text verification summaries are excluded to protect candidate privacy. Per-rank numeric scores (relevance_grade, structural_score, contextual_score, utility_score) and aggregate run-level criterion totals are preserved verbatim from the LessieAI evaluator.",
+  "aggregate_criterion_verdicts": {
+    "met": 1781,
+    "partially_met": 89,
+    "not_met": 35,
+    "total": 1905
+  },
+  "results": [
+    {
+      "query_id": "rec_0001",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0002",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.75,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.875,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.875,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0003",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0004",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.875,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.875,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0005",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.8,
+          "structural_score": 1.0,
+          "contextual_score": 0.65,
+          "utility_score": 0.825,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0006",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.7,
+          "structural_score": 1.0,
+          "contextual_score": 0.65,
+          "utility_score": 0.825,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0007",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.9,
+          "structural_score": 0.95,
+          "contextual_score": 0.65,
+          "utility_score": 0.8,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0008",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.85,
+          "contextual_score": 1.0,
+          "utility_score": 0.925,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.8333,
+          "structural_score": 1.0,
+          "contextual_score": 0.65,
+          "utility_score": 0.825,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.6667,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.6667,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0009",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.8,
+          "structural_score": 1.0,
+          "contextual_score": 0.65,
+          "utility_score": 0.825,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.6,
+          "structural_score": 0.95,
+          "contextual_score": 0.65,
+          "utility_score": 0.8,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0010",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.875,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0011",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0012",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 0.9167,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 0.8333,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 0.8333,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.75,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0013",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 0.9167,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 0.9167,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 0.8333,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 0.5833,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 0.9167,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.6667,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.75,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.75,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.5833,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.5833,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0014",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0015",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0016",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.8,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0017",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.8,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.7,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.6,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0018",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0019",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 0.9,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 0.9,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.8,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.8,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.8,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.7,
+          "structural_score": 1.0,
+          "contextual_score": 0.65,
+          "utility_score": 0.825,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.7,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0020",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 0.65,
+          "utility_score": 0.825,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 0.65,
+          "utility_score": 0.825,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.8,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0021",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0022",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 0.8,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0023",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0024",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0025",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.875,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0026",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.85,
+          "contextual_score": 1.0,
+          "utility_score": 0.925,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.8,
+          "contextual_score": 1.0,
+          "utility_score": 0.9,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.75,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0027",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0028",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.9,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.9,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.9,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0029",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 0.625,
+          "structural_score": 0.9,
+          "contextual_score": 0.65,
+          "utility_score": 0.775,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 0.8,
+          "contextual_score": 1.0,
+          "utility_score": 0.9,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 0.875,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 0.875,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 0.875,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 0.875,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        }
+      ]
+    },
+    {
+      "query_id": "rec_0030",
+      "candidates": [
+        {
+          "candidate_id": "candidate_01",
+          "rank": 1,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_02",
+          "rank": 2,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_03",
+          "rank": 3,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_04",
+          "rank": 4,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_05",
+          "rank": 5,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_06",
+          "rank": 6,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_07",
+          "rank": 7,
+          "relevance_grade": 0.8333,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_08",
+          "rank": 8,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_09",
+          "rank": 9,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_10",
+          "rank": 10,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_11",
+          "rank": 11,
+          "relevance_grade": 1.0,
+          "structural_score": 1.0,
+          "contextual_score": 1.0,
+          "utility_score": 1.0,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_12",
+          "rank": 12,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_13",
+          "rank": 13,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_14",
+          "rank": 14,
+          "relevance_grade": 1.0,
+          "structural_score": 0.9,
+          "contextual_score": 1.0,
+          "utility_score": 0.95,
+          "error": null
+        },
+        {
+          "candidate_id": "candidate_15",
+          "rank": 15,
+          "relevance_grade": 1.0,
+          "structural_score": 0.95,
+          "contextual_score": 1.0,
+          "utility_score": 0.975,
+          "error": null
+        }
+      ]
+    }
+  ]
+}
