@@ -1,8 +1,8 @@
 # Marketlead (TopCatch Agent) on PeopleSearchBench-Recruiting
 
-Hi, I’m Veronika Klimova. My team and I help companies find specific talent through the Marketlead platform. We built our own precision search module for multi-criteria candidate matching and named it **TopCatch Agent**.
+Hi, I’m Veronika Klimova. My team and I help companies find specific talent through the Marketlead platform. As of December 16, 2026, we scored 98.14 / 100 (98.14 ± 0.06 across three independent runs)—the highest published score on the recruiting track.
 
-I wanted to see how well our search performs on [PeopleSearchBench](https://github.com/LessieAI/people-search-bench), so I took on all 30 recruiting queries.
+We built our own precision search module for multi-criteria candidate matching and named it **TopCatch Agent**. I wanted to see how well our search performs on [PeopleSearchBench](https://github.com/LessieAI/people-search-bench), so I took on all 30 recruiting queries.
 
 If you spot a mistake, have a question, or would have approached something differently, feel free to [message me on LinkedIn](https://www.linkedin.com/in/veronika-klimova/). I’d love to hear from you.
 
