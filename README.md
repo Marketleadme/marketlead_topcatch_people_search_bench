@@ -1,5 +1,7 @@
 # Marketlead (TopCatch Agent) on PeopleSearchBench-Recruiting
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25334482.svg)](https://doi.org/10.5281/zenodo.25334482)
+
 Hi, I’m Veronika Klimova. My team and I help companies find specific talent through the Marketlead platform. As of December 16, 2026, we scored 98.14 / 100 (98.14 ± 0.06 across three independent runs)—the highest published score on the recruiting track.
 
 We built our own precision search module for multi-criteria candidate matching and named it **TopCatch Agent**. I wanted to see how well our search performs on [PeopleSearchBench](https://github.com/LessieAI/people-search-bench), so I took on all 30 recruiting queries.
@@ -11,6 +13,7 @@ If you spot a mistake, have a question, or would have approached something diffe
 Vendor self-evaluation artifacts and technical report for **Marketlead (TopCatch Agent)** on the 30-query Recruiting track of [PeopleSearchBench](https://github.com/LessieAI/people-search-bench) (`arXiv:2603.27476`, commit `f1afbb9`).
 
 - **Technical Report (PDF):** [report/marketlead-psb-recruiting-technical-report.pdf](report/marketlead-psb-recruiting-technical-report.pdf)
+- **Zenodo Archive (DOI):** [10.5281/zenodo.25334482](https://doi.org/10.5281/zenodo.25334482)
 - **Author:** Veronika Klimova ([LinkedIn](https://www.linkedin.com/in/veronika-klimova/) · [veronika@topcatch.io](mailto:veronika@topcatch.io))
 - **Evaluation Date:** December 16, 2026
 - **Evaluator:** Unmodified `LessieAI/people-search-bench` `CriteriaEvaluator` (`google/gemini-3-flash-preview` + live Tavily `advanced` web search)
@@ -118,6 +121,7 @@ python3 scripts/recompute_metrics.py
   institution = {Marketlead (TopCatch Agent)},
   year   = {2026},
   month  = {December},
-  url    = {https://github.com/Marketleadme/marketlead_topcatch_people_search_bench}
+  doi    = {10.5281/zenodo.25334482},
+  url    = {https://doi.org/10.5281/zenodo.25334482}
 }
 ```
